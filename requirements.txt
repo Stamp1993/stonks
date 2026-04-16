@@ -1,11 +1,6 @@
-newspaper3k
+requests
+beautifulsoup4
 feedparser
-selenium
-aiohttp
-yfinance
-alpha_vantage
-ta-lib
-pandas-datareader
 datasets
 accelerate
 peft
